@@ -23,7 +23,6 @@ My background spans data analytics, automotive operations, marketing strategy, a
 | [Spotify Premium Student Adoption Analysis](https://github.com/karenkoomson80-ux/spotify-student-adoption-analysis) | End-to-end survey analytics, data preparation, regression analysis, Tableau visualization, and consumer insights. |
 | [Variable Annuity Customer Segmentation](https://github.com/karenkoomson80-ux/variable-annuity-customer-segmentation) | Customer segmentation, exploratory analysis of 32,264 customer records, and targeted marketing recommendations using SAS Viya. |
 | [Credit Card Default Prediction](https://github.com/karenkoomson80-ux/credit-card-default-prediction) | Predictive modeling and credit risk analysis of 30,000 customer records using R, Logistic Regression and Random Forest (ROC-AUC: 0.769). |
-
 | [U.S. Vehicle Recall Analysis](https://github.com/karenkoomson80-ux/vehicle-recall-analysis) | Data cleaning and analysis of over 300,000 vehicle recall records. |
 | [Airbnb Pricing Analysis](https://github.com/karenkoomson80-ux/airbnb-pricing-analysis) | Exploring pricing patterns and market trends in Los Angeles. |
 | [Library Database System](https://github.com/karenkoomson80-ux/library-database-system) | Relational database design and SQL-based data management. |
