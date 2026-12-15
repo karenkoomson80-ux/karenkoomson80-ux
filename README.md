@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**karenkoomson80-ux/karenkoomson80-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Karen Koomson 👋
 
-Here are some ideas to get you started:
+**Data Analytics | Business Intelligence | Business Strategy**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a graduate student pursuing an M.S. in Data Analytics Engineering with a concentration in Business Analytics at George Mason University, graduating in May 2027.
+
+My background spans data analytics, automotive operations, marketing strategy, and creative development. I am passionate about transforming complex data into meaningful insights that support informed business decisions.
+
+## Technical Skills
+
+- **Programming:** Python, R, SQL
+- **Data Visualization:** Tableau, SAS Visual Analytics, Excel
+- **Databases:** PostgreSQL, MySQL
+- **Analytics:** Exploratory Data Analysis, Statistical Modeling, Predictive Analytics, Machine Learning
+- **Optimization:** Gurobi, Excel Solver
+- **Cloud & Data Engineering:** AWS S3, AWS Glue DataBrew
+
+## Selected Projects
+
+| Project | Description |
+|---|---|
+| [U.S. Vehicle Recall Analysis](https://github.com/karenkoomson80-ux/vehicle-recall-analysis) | Data cleaning and analysis of over 300,000 vehicle recall records. |
+| [Airbnb Pricing Analysis](https://github.com/karenkoomson80-ux/airbnb-pricing-analysis) | Exploring pricing patterns and market trends in Los Angeles. |
+| [Library Database System](https://github.com/karenkoomson80-ux/library-database-system) | Relational database design and SQL-based data management. |
+
+## Areas of Interest
+
+- Data Analytics & Business Intelligence
+- Predictive Modeling & Machine Learning
+- Customer & Marketing Analytics
+- Business Strategy & Operations Research
+- Data-Driven Decision Making
+
+## Currently Working On
+
+- Expanding my data analytics portfolio
+- Developing my Power BI skills
+- Applying analytics to real-world business challenges
+
+## Let's Connect
+
+Based in Northern Virginia, USA.
+
+Open to full-time analytics and business intelligence opportunities following my graduation in May 2027.
+
+---
+
+*Turning data into insights and insights into impact.*
